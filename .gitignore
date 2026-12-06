@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.log
+.env
+*.pem
+*.key
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/*.tfstate.lock.info
